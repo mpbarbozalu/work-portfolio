@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Mariana's portfolio"
+  navbar:
+    right:
+      - icon: github
+        href: https://github.com/mpbarbozalu
+        aria-label: GitHub
+    left:
+      - text: "Mariana P Barboza"
+        href: index.qmd
+      - text: "My research focus"
+        href: research_focus.qmd
+      - text: "My prelimanary results"
+        href: portfolio.qmd
+
+format:
+  html:
+    theme: minty
+
+
+
+
+
